@@ -1,201 +1,55 @@
+# Hi, I'm Muhammad Talha Fareed
 
+Software engineering student at UET Lahore. I build desktop and web apps in C# and SQL Server.
 
-<!--------|---------|---------|------------------- Main Banner  ---------------------------------------------------------------->
-<div align="center">
-  <h2 style="margin-top:-10px; font-weight:600;">
-    Hi there, Welcome to my GitHub Profile!
-  </h2>
-</div>
+**[See my portfolio](https://talha-fareed.vercel.app)**
 
-<!-- Theme: Midnight Indigo to Electric Cyan -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a3093,100:00c6ff&height=220&section=header&text=I'm%20Qadees%20Asghar&fontSize=64&fontAlign=50&fontAlignY=60&animation=fadeIn&fontColor=ffffff&desc=Software%20Engineer%20|%20Machine%20Learning%20|%20Deep%20Learning%20|%20LLMs&descAlign=50&descAlignY=88&descSize=24&descColor=b8f2ff&shadow=true" alt="Header" />
-</div>
+## Tools and languages
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=26&duration=3000&pause=1200&color=00C6FF&center=true&vCenter=true&width=700&height=55&lines=Building+Intelligent+Systems;Exploring+Deep+Learning+Architectures;Training+and+Fine-Tuning+LLMs;Turning+Data+into+Decisions" alt="Typing SVG" />
-</div>
-
-<!------------------------------------------------------------------------ Tech Stack ------------------------------------------------------------------------>
-### **My Tools & Languages:**
-<div align="center">
-  <img width="40" height="40" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img width="40" height="40" alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
-  <img width="40" height="40" alt="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
-  <img width="40" height="40" alt="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img width="40" height="40" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img width="40" height="40" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img width="40" height="40" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img width="40" height="40" alt="PyTorch" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" />
-  <img width="40" height="40" alt="TensorFlow" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
-  <img width="40" height="40" alt="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
-  <img width="40" height="40" alt="Pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
-  <img width="40" height="40" alt="Jupyter" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" />
-  <img width="40" height="40" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img width="40" height="40" alt="GitHub" src="https://cdn.simpleicons.org/github/ffffff" />
-  <img width="40" height="40" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-  <img width="40" height="40" alt="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-</div>
-<br>
-
-<!------------------------------------------------------------------------ ABout me(views, followers) ------------------------------------------------------------------------>
-
-<p align="center">
-  <a href="https://profile-summary-for-github.com/user/Qadees-Asghar">
-    <img src="https://img.shields.io/badge/Profile_Summary-Click_Here-1B1B3A?style=for-the-badge&logo=github&logoColor=white" alt="Profile Summary" />
-    <img src="https://komarev.com/ghpvc/?username=Qadees-Asghar&label=Profile%20Views&color=4B2172&style=for-the-badge" height="50"/>
-    <img src="https://img.shields.io/github/followers/Qadees-Asghar?label=Followers&color=0E5C8A&style=for-the-badge&logo=github&logoColor=white" height="50"/>
-   <img src="https://img.shields.io/github/stars/Qadees-Asghar?label=Total%20Stars&color=0E7490&style=for-the-badge&logo=star&logoColor=00E5FF" height="50"/>
-  </a>
+<p>
+  <img width="40" height="40" alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+  <img width="40" height="40" alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
+  <img width="40" height="40" alt="SQL Server" title="SQL Server" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
+  <img width="40" height="40" alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img width="40" height="40" alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img width="40" height="40" alt="HTML" title="HTML" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img width="40" height="40" alt="CSS" title="CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img width="40" height="40" alt="Bootstrap" title="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
+  <img width="40" height="40" alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img width="40" height="40" alt="Visual Studio" title="Visual Studio" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-original.svg" />
+  <img width="40" height="40" alt="VS Code" title="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
 </p>
 
+## About me
 
-<!------------------------------------------------------------------------ Divider ------------------------------------------------------------------------>
+I like knowing how software works beneath the surface, from designing database tables to wiring logic gates on a breadboard. Right now I'm building CampusLink, a campus web app in ASP.NET Core.
 
-</div>
+## Projects
 
-<!------------------------------------------------------------------------ Gradient Line ------------------------------------------------------------------------>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:6a3093,100:00c6ff&height=2">
+| Project | What it is | State |
+|---|---|---|
+| [ChatNova](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/chatnova) | Windows chat app in C# and SQL Server, built by a team of four | Complete |
+| [CampusLink](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/campuslink) | Campus web app in ASP.NET Core | In progress |
+| [Water Level Indicator](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/water-level-indicator) | Four-level detector built from logic ICs, team project | Complete |
+| [Lost Item Finder](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/lost-item-finder) | University lost and found platform, team project | Specification |
+| [Visa Planner](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/visa-planner) | Python command-line program | Complete |
+| [ProApply](https://github.com/muhammad-talha-fareed/portfolio/tree/main/projects/proapply) | Study-abroad portal | Front-end prototype |
 
+## Education
 
-
-## About Me
-
-I'm a Software Engineering student at **UET Lahore** with an interest in building reliable, secure, and scalable software.
-
-I work with **C#, SQL Server, JavaScript, TypeScript, and modern web technologies**. My knowledge extends to desktop application development, REST APIs, relational databases, authentication, real-time communication, system architecture, version control, and software testing.
-
-I enjoy understanding how software works beneath the surface from designing database structures and tracing algorithms to exploring network communication, securing applications, and integrating complex systems.
-
-I'm continuously expanding my technical knowledge through hands-on development, experimentation, and solving real-world engineering problems.
-
-## Education:
-<div align="center">
-  <table>
-    <tr>
-      <td width="130" align="center">
-        <img src="Education Logo/UET Lahore.png" width="130" alt="UET"/>
-      </td>
-      <td align="center">
-        <h2>Bachelor of Science in Software Engineering</h2>
-        <h4><a href="https://uet.edu.pk">University of Engineering & Technology (UET)</a> • Lahore, Pakistan</h4>
-        <h5>2025 – 2029 | Department of Data Science | Batch 2025</h5>
-      </td>
-      <td width="130" align="center">
-        <img src="Education Logo/UET CS department.png" width="130" alt="UET CS"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-
-<!------------------------------------------------------------------------Research Interests ------------------------------------------------------------------------>
-
-<div align="center">
-<img width="311" alt="image" src="https://github.com/user-attachments/assets/2ca12970-5732-4eef-bcfa-91d7ac427fef" />
-</div>
-</br>
-
-<img width="1032" alt="image" src="https://github.com/user-attachments/assets/9682d7fd-c876-4054-9e82-e6477f5d292b" />
-
-
-
-<!------------------------------------------------------------------------Github Activity ------------------------------------------------------------------------>
-
-<div align="center">
-<img width="302" alt="image" src="https://github.com/user-attachments/assets/9081e5b1-af22-4fcb-8bc2-c2459f8ec644" />
-</div>
-
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Qadees-Asghar&theme=radical" width="100%" style="display: block;" />
-</div>
-
-<!--Table -->
-<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; margin-left: -8px; margin-right: -8px; width: calc(100% + 16px);">
+<table>
   <tr>
-    <td style="padding: 0; margin: 0; width: 33.33%;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Qadees-Asghar&theme=radical" style="width: 100%; display: block;" />
-    </td>
-    <td style="padding: 0; margin: 0; width: 33.33%;">
-      <img src="https://github-readme-stats.vercel.app/api?username=Qadees-Asghar&amp;theme=dark&amp;show_icons=true" alt="Qadees-Asghar's GitHub Stats" style="width: 100%; height: auto; display: block;" />
-    </td>
-    <td style="padding: 0; margin: 0; width: 33.33%;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Qadees-Asghar&theme=dark&hide_border=true&background=0D1117&ring=AE81FF&fire=AE81FF&currStreakLabel=AE81FF&sideLabels=FFFFFF&sideNums=AE81FF&dates=FFFFFF" alt="Qadees-Asghar's Streak Stats" style="width: 100%; height: auto; display: block;" />
+    <td><img src="Education Logo/UET Lahore.png" width="90" alt="UET Lahore" /></td>
+    <td>
+      <strong>Bachelor of Science in Software Engineering</strong><br />
+      University of Engineering &amp; Technology (UET), Lahore<br />
+      Batch 2025
     </td>
   </tr>
 </table>
 
-<!------------------------------------------------------------------------Connect with me ------------------------------------------------------------------------>
+## Contact
 
-<div align="center">
-<img width="308" alt="image" src="https://github.com/user-attachments/assets/d68510e4-aa37-432b-8e54-6e86d00c0d22" />
-</div>
-</br>
+[Open an issue on my portfolio](https://github.com/muhammad-talha-fareed/portfolio/issues/new) and I'll see it.
 
-
-<p align="center">
-  <a href="mailto:theqadees@gmail.com" target="_blank">
-    <img src="Connect with me Cards/Primary Email.png" alt="Primary Email" width="22%">
-  </a>
-  <a href="mailto:qadeesasghar404@gmail.com" target="_blank">
-    <img src="Connect with me Cards/Secondary Email.png" alt="Secondary Email" width="22%">
-  </a>
-  <a href="https://www.linkedin.com/in/qadees-asghar-734307316" target="_blank">
-    <img src="Connect with me Cards/LinkedIn.png" alt="LinkedIn" width="22%">
-  </a>
-</p>
-
-</br>
-
-
-
-
-
-
-<!------------------------------------------------------------------------ Social Icons ------------------------------------------------------------------------>
-<div align="center">
-  <a href="mailto:theqadees@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" width="55" alt="Gmail"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:qadeesasghar404@gmail.com">
-    <img src="https://img.icons8.com/color/48/microsoft-outlook-2019.png" width="55" alt="Outlook"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/qadees-asghar-734307316">
-    <img src="https://img.icons8.com/color/48/linkedin.png" width="55" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Qadees-Asghar">
-    <img src="https://img.icons8.com/fluency/48/github.png" width="55" alt="GitHub"/>
-  </a>
-</div>
-
-<!-- Divider -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=3&width=100%&section=footer"/>
-</div>
-
-<!------------------------------------------------------------------------ Final Call to Action – Killer Button ------------------------------------------------------------------------>
-<div align="center">
-  <a href="mailto:theqadees@gmail.com">
-    <img src="https://img.shields.io/badge/LET'S_BUILD_TOGETHER-2A1A4A?style=for-the-badge&logo=rocket&logoColor=white&labelColor=2A1A4A&color=003344" height="60"/>
-  </a>
-</div>
-<!------------------------------------------------------------------------ Text ------------------------------------------------------------------------>
-<div align="center">
-  <p style="font-size:24px; color:#AE81FF;">
-    <strong>Research • Technical Roles •  • AI/ML • Full-Stack Developer</strong>
-  </p>
-
-  <p style="color:#FFFFFF; font-size:15px;">
-    <em>Last Updated: July 2026 • Built with precision for engineering excellence</em>
-  </p>
-</div>
-
-<!-- Gradient Divider -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:AE81FF,50:9B6BFF,100:006064&height=2">
-</div>
+<sub>Forked from [Qadees Asghar's profile](https://github.com/Qadees-Asghar/Qadees-Asghar).</sub>
