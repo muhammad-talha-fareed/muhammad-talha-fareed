@@ -50,6 +50,6 @@ I like knowing how software works beneath the surface, from designing database t
 
 ## Contact
 
-[Open an issue on my portfolio](https://github.com/muhammad-talha-fareed/portfolio/issues/new) and I'll see it.
+The original ChatNova repository is [here](https://github.com/muhammad-talha-fareed/ChatNova). For anything else, [open an issue on my portfolio](https://github.com/muhammad-talha-fareed/portfolio/issues/new) and I'll see it.
 
 <sub>Forked from [Qadees Asghar's profile](https://github.com/Qadees-Asghar/Qadees-Asghar).</sub>
